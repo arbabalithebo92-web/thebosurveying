@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Thebo Surveying | Remote Quantity Surveyor for Subcontractors</title>
+<meta name="description" content="Remote quantity surveying for UK and US subcontractors: quantity takeoffs, BOQs, bar bending schedules, earthworks and payment applications. 17 years' experience. First package free.">
+<style>
+:root{--navy:#0D1B33;--navy2:#14284A;--orange:#F28C28;--ink:#1D2433;--mute:#5B6475;--line:#E3E7EE;--bg:#F6F7FA;--white:#fff;
+--sans:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);font-size:17px;line-height:1.6}
+a{color:inherit}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{background:var(--navy);color:var(--white)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:22px;letter-spacing:.5px;text-decoration:none}
+.logo span{color:var(--orange)}
+nav ul{display:flex;gap:22px;list-style:none;font-size:15px}
+nav ul a{text-decoration:none;opacity:.85}
+nav ul a:hover{opacity:1}
+.hero{padding:72px 0 88px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.1;font-weight:800;overflow-wrap:break-word;min-width:0}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p{font-size:19px;color:#C9D3E3;margin:20px 0 30px;max-width:560px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:8px;font-weight:700;text-decoration:none;transition:transform .15s,opacity .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--orange);color:var(--navy)}
+.btn.ghost{border:2px solid #4A5D80;color:var(--white)}
+.sheet{background:var(--white);color:var(--ink);border-radius:12px;padding:22px;box-shadow:0 20px 50px rgba(0,0,0,.35);font-size:14px}
+.sheet h3{font-size:15px;margin-bottom:4px}
+.sheet small{color:var(--mute)}
+.sheet table{width:100%;border-collapse:collapse;margin-top:14px}
+.sheet th{background:var(--navy);color:var(--white);text-align:left;padding:7px 8px;font-weight:600}
+.sheet td{padding:7px 8px;border-bottom:1px solid var(--line)}
+.sheet td.n{text-align:right;font-variant-numeric:tabular-nums}
+.sheet .flag{color:#B4501A;font-weight:700}
+.sheet .note{margin-top:10px;color:var(--mute);font-size:12px}
+section{padding:80px 0}
+section.alt{background:var(--bg)}
+h2{font-size:clamp(28px,3.5vw,38px);line-height:1.2;font-weight:800;color:var(--navy);margin-bottom:14px}
+.lead{color:var(--mute);max-width:640px;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:26px;border-top:4px solid var(--orange)}
+.card h3{font-size:19px;color:var(--navy);margin-bottom:8px}
+.card p{color:var(--mute);font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;counter-reset:s}
+.step{padding-left:58px;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;background:var(--navy);color:var(--orange);font-weight:800;display:grid;place-items:center;font-size:19px}
+.step h3{color:var(--navy);font-size:19px;margin-bottom:6px}
+.step p{color:var(--mute);font-size:16px}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.facts{list-style:none;display:grid;gap:12px}
+.facts li{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.facts b{color:var(--navy)}
+.cta{background:var(--navy);color:var(--white);text-align:center}
+.cta h2{color:var(--white)}
+.cta p{color:#C9D3E3;max-width:600px;margin:0 auto 30px}
+.cta .btns{justify-content:center}
+footer{background:#08132A;color:#8C97AC;font-size:14px;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (max-width:860px){.hero,.about{grid-template-columns:minmax(0,1fr)}.grid,.steps{grid-template-columns:minmax(0,1fr)}nav ul{display:none}.hero{padding:48px 0 64px}}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <nav aria-label="Main">
+   <a class="logo" href="#">THEBO <span>SURVEYING</span></a>
+   <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#how">How it works</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+   </ul>
+  </nav>
+  <div class="hero">
+   <div>
+    <h1>Your takeoffs done. <em>You price and win.</em></h1>
+    <p>Remote quantity surveying for subcontractors in the UK and US. Clear Excel quantities from your drawings, usually within 48 hours.</p>
+    <div class="btns">
+     <a class="btn primary" href="https://wa.me/923445612046?text=Hi%20Arbab%2C%20I%20have%20drawings%20for%20a%20takeoff." rel="noopener" target="_blank">Send drawings on WhatsApp</a>
+     <a class="btn ghost" href="mailto:arbabalithebo92@gmail.com?subject=Takeoff%20request">Email me</a>
+    </div>
+   </div>
+   <div class="sheet" aria-label="Sample takeoff extract (fictional)">
+    <h3>Sample: drylining takeoff extract</h3>
+    <small>Fictional project, for illustration only</small>
+    <table>
+     <thead><tr><th>Item</th><th>Unit</th><th>Qty</th></tr></thead>
+     <tbody>
+      <tr><td>Partition type P1, 70mm stud, 1×15mm each side</td><td>m²</td><td class="n">232.2</td></tr>
+      <tr><td>Partition type P2, acoustic, 2×15mm each side</td><td>m²</td><td class="n">91.8</td></tr>
+      <tr><td>MF ceiling, 1×12.5mm board</td><td>m²</td><td class="n">418.6</td></tr>
+      <tr><td>Skirting</td><td>m</td><td class="n">291.6</td></tr>
+      <tr><td class="flag">Query: door D14 missing from schedule</td><td>nr</td><td class="n">1</td></tr>
+     </tbody>
+    </table>
+    <p class="note">Every sheet lists drawing references, assumptions and open queries.</p>
+   </div>
+  </div>
+ </div>
+</header>
+
+<section id="services">
+ <div class="wrap">
+  <h2>What I measure for you</h2>
+  <p class="lead">Fixed price per package, agreed before I start. You get an Excel file you can price straight away.</p>
+  <div class="grid">
+   <div class="card"><h3>Quantity takeoffs</h3><p>Drylining, ceilings, roofing, glazing, fit-out, plumbing and groundworks, measured from PDF or DWG drawings.</p></div>
+   <div class="card"><h3>Bills of quantities</h3><p>Trade-by-trade BOQs with clear descriptions, ready for your rates or for a tender return.</p></div>
+   <div class="card"><h3>Bar bending schedules</h3><p>Rebar cutting lengths, shapes and weights checked against the structural drawings.</p></div>
+   <div class="card"><h3>Earthworks</h3><p>Cut and fill volumes, trench and excavation quantities from levels and sections.</p></div>
+   <div class="card"><h3>Payment applications</h3><p>Monthly valuations, variations and final account support, with the evidence laid out.</p></div>
+   <div class="card"><h3>Drawing checks</h3><p>Schedules against plans, addenda against drawings. Gaps listed before you commit a price.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="how" class="alt">
+ <div class="wrap">
+  <h2>How it works</h2>
+  <p class="lead">No contracts or retainers needed to start. Your first package is free, so you can judge the work first.</p>
+  <div class="steps">
+   <div class="step"><h3>Send the drawings</h3><p>WhatsApp or email the drawings, the package and your deadline.</p></div>
+   <div class="step"><h3>Agree the price</h3><p>I confirm scope, fixed price and delivery time before starting.</p></div>
+   <div class="step"><h3>Get your Excel</h3><p>Quantities, assumptions and queries, usually within 48 hours.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="wrap about">
+  <div>
+   <h2>About me</h2>
+   <p class="lead" style="margin-bottom:0">I'm Arbab Ali Thebo, a Senior Quantity Surveyor and Engineering Surveyor with 17 years on building and infrastructure projects. I work remotely from Pakistan and support subcontractors who need accurate quantities without hiring a full-time estimator.</p>
+  </div>
+  <ul class="facts">
+   <li><b>17+ years</b> in surveying and quantity surveying</li>
+   <li><b>Software:</b> AutoCAD (DWG), PlanSwift, Bluebeam, Excel</li>
+   <li><b>Qualification:</b> DAE Civil Engineering</li>
+   <li><b>Turnaround:</b> usually 24 to 48 hours per package</li>
+  </ul>
+ </div>
+</section>
+
+<section id="contact" class="cta">
+ <div class="wrap">
+  <h2>Got a tender due this week?</h2>
+  <p>Send the drawings now. First package free, then a fixed price agreed before every job.</p>
+  <div class="btns">
+   <a class="btn primary" href="https://wa.me/923445612046?text=Hi%20Arbab%2C%20I%20have%20drawings%20for%20a%20takeoff." rel="noopener" target="_blank">WhatsApp +92 344 5612046</a>
+   <a class="btn ghost" href="mailto:arbabalithebo92@gmail.com?subject=Takeoff%20request">arbabalithebo92@gmail.com</a>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <span>© 2026 Arbab Ali Thebo, Thebo Surveying. Mirpur Bathoro, District Sujawal, Sindh, Pakistan.</span>
+  <span>Sample figures on this page are fictional.</span>
+ </div>
+</footer>
+</body>
+</html>
